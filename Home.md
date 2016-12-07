@@ -59,10 +59,10 @@ The executor function can contain 2 more parmeters. `onCancel` and `notify`.
 With these you can do something on cancellation and notify other who lisen on the
 promise notifications. `onCancel` is the third parameter and `notify` is the fourth.
 
-Knowing this we can add this to the `getSomeReasource` executor.
+Knowing this we can add this to the `getSomeResource` executor.
 
 ```js
-// For those who listen on notifications we send them progression events
+// For those who listen on our notifications we send them the xhr progression events
 xhr.addEventListener('progress', notify);
 
 // And for those who want to cancel the promise/request we abort the request
