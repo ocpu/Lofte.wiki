@@ -62,13 +62,13 @@ promise notifications. `onCancel` is the third parameter and `notify` is the fou
 Knowing this we can add this to the `getSomeResource` executor.
 
 ```js
-// For those who listen on our notifications we send them the xhr progression events
-xhr.addEventListener('progress', notify);
-
 // And for those who want to cancel the promise/request we abort the request
 onCancel(function() {
     xhr.abort();
 });
+
+// For those who listen on our notifications we send them the xhr progression events
+xhr.addEventListener('progress', notify);
 ```
 
 
