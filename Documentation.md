@@ -11,10 +11,10 @@ thrown in the resolver function, the promise is rejected. The return value of th
 resolver is ignored.
 
 ### Methods
-#### [[Lofte.prototype.then([onResolved][, onRejected]);|then]]
+#### [Lofte.prototype.then([onResolved][, onRejected])](then)
 Appends fulfillment and rejection handlers to the promise, and returns a new promise resolving to the return value of the called handler, or to its original settled value if the promise was not handled (i.e. if the relevant handler onFulfilled or onRejected is not a function).
 
-#### [[Lofte.prototype.catch|catch]]
+#### [Lofte.prototype.catch([onRejected])](catch)
 Appends a rejection handler callback to the promise, and returns a new promise resolving to the return value of the callback if it is called, or to its original fulfillment value if the promise is instead fulfilled.
 
 #### [[Lofte.all(iterable)|all]]
