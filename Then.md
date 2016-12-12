@@ -27,6 +27,4 @@ A Function called when the Promise is rejected. This function has one argument, 
 #### Return value
 A Promise.
 
-___From [MDN][url-mdn]___
-
-[url-mdn]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/then
+___From [MDN Promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/then)___
