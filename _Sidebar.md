@@ -2,6 +2,7 @@
 
 **Documentation**
 - [Instantiation][url-doc-inst]
+
 [Example][url-example]
 
 [url-home]: https://github.com/PoroShadows/Lofte/wiki
