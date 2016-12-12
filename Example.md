@@ -1,4 +1,4 @@
-This example was taken from [promisejs.org](https://www.promisejs.org/) so I did not
+This example was taken from <https://www.promisejs.org/> so I did not
 write this but still holds true to Lofte. `new Promise` is replaced with `new Lofte`
 since Lofte does not replace nor define the Promise variable.
 
