@@ -8,8 +8,8 @@
 - [[Lofte.all|all]]
 - [[Lofte.race|race]]
 
-[[Filesystem Example|filesystem-example]]
-
-[[XmlHttpRequest Example|xhr-example]]
+__Examples__
+- [[Filesystem Example|filesystem-example]]
+- [[XmlHttpRequest Example|xhr-example]]
 
 [url-home]: https://github.com/PoroShadows/Lofte/wiki
