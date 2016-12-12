@@ -1,7 +1,3 @@
-This example was taken from <https://www.promisejs.org/> so I did not
-write this myself but still a good example. `new Promise` is replaced with `new Lofte`
-since Lofte does not replace nor define the Promise variable.
-
 Consider the following synchronous JavaScript function to read a file and parse it
 as JSON. It is simple and easy to read, but you wouldn't want to use it in most
 applications as it is blocking. This means that while you are reading the file from
@@ -127,3 +123,5 @@ function readJSON(filename){
 }
 ```
 This is very close to the simple synchronous example we started out with.
+
+___From [Promise JS](https://www.promisejs.org/)___
