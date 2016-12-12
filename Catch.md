@@ -1,4 +1,4 @@
-The __catch()__ method returns a Promise and deals with rejected cases only. It behaves the same as calling [[Promise.prototype.then(undefined, onRejected)|then]].
+The __catch()__ method returns a Promise and deals with rejected cases only. It behaves the same as calling [[Lofte.prototype.then(undefined, onRejected)|then]].
 
 ### Syntax
 ```js
