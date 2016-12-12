@@ -1,12 +1,12 @@
-[Home][url-home]
+[[Home|]]
 
-[**Documentation**][url-doc]
-- .then
-- .catch
-- resolve
-- reject
-- all
-- race
+[[**Documentation**|documentation]]
+- [[.then|then]]
+- [[.catch|catch]]
+- [[Lofte.resolve|resolve]]
+- [[Lofte.reject|reject]]
+- [[Lofte.all|all]]
+- [[Lofte.race|race]]
 
 [Example][url-example]
 
