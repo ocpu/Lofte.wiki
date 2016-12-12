@@ -16,4 +16,17 @@ Appends fulfillment and rejection handlers to the promise, and returns a new pro
 
 #### [[Lofte.prototype.catch|catch]]
 Appends a rejection handler callback to the promise, and returns a new promise resolving to the return value of the callback if it is called, or to its original fulfillment value if the promise is instead fulfilled.
-[url-doc-then]: https://github.com/PoroShadows/Lofte/wiki/then
+
+#### [[Lofte.all(iterable)|all]]
+Returns a promise that either fulfills when all of the promises in the iterable argument have fulfilled or rejects as soon as one of the promises in the iterable argument rejects. If the returned promise fulfills, it is fulfilled with an array of the values from the fulfilled promises in same order as defined in the iterable. If the returned promise rejects, it is rejected with the reason from the first promise in the iterable that rejected. This method can be useful for aggregating results of multiple promises.
+
+#### [[Lofte.race(iterable)|race]]
+Returns a promise that fulfills or rejects as soon as one of the promises in the iterable fulfills or rejects, with the value or reason from that promise.
+
+#### [[Lofte.reject(reason)|reject]]
+Returns a Promise object that is rejected with the given reason.
+
+#### [[Lofte.resolve(value)|resolve]]
+Returns a Promise object that is resolved with the given value. If the value is a thenable (i.e. has a then method), the returned promise will "follow" that thenable, adopting its eventual state; otherwise the returned promise will be fulfilled with the value. Generally, if you don't know if a value is a promise or not, Promise.resolve(value) it instead and work with the return value as a promise.
+
+___Standardized method descriptions from [MDN Promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/then)___
