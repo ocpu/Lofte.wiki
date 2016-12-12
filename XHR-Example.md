@@ -1,5 +1,5 @@
 Most common example is with xhr (XmlHttpRequest) since it takes some
-time to get a response and data. And the most obvious asynchronous operation
+time to get a response and data. And the most obvious asynchronous operation.
 ```js
 getSomeResource('https://example.com').then(function(data) {
     console.log(data);
