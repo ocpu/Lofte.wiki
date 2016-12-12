@@ -1,9 +1,12 @@
 # Instantiation
 
 ### Lofte
+```js
+new Lofte(/*resolver*/ function (resolve, reject, onCancel, notify) {})
 ```
-new Lofte(resolver)
-```
+#### resolver
+
+
 
 | Param | Type |
 | --- | --- |
@@ -20,3 +23,5 @@ new Lofte(resolver)
 | onCancel | `function(Function)` |
 | notify | `function(*)` |
 
+
+The 
