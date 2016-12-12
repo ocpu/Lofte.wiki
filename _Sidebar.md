@@ -1,4 +1,4 @@
-[[Home|]]
+[Home][url-home]
 
 [[**Documentation**|documentation]]
 - [[.then|then]]
@@ -8,8 +8,6 @@
 - [[Lofte.all|all]]
 - [[Lofte.race|race]]
 
-[Example][url-example]
+[Example][example]
 
 [url-home]: https://github.com/PoroShadows/Lofte/wiki
-[url-doc]: https://github.com/PoroShadows/Lofte/wiki/Documentation
-[url-example]: https://github.com/PoroShadows/Lofte/wiki/Example
