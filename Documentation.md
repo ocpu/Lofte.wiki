@@ -12,6 +12,8 @@ resolver is ignored.
 
 ### Methods
 #### [[Lofte.prototype.then|then]]
-#### [[Lofte.prototype.catch|catch]]
+Appends fulfillment and rejection handlers to the promise, and returns a new promise resolving to the return value of the called handler, or to its original settled value if the promise was not handled (i.e. if the relevant handler onFulfilled or onRejected is not a function).
 
+#### [[Lofte.prototype.catch|catch]]
+Appends a rejection handler callback to the promise, and returns a new promise resolving to the return value of the callback if it is called, or to its original fulfillment value if the promise is instead fulfilled.
 [url-doc-then]: https://github.com/PoroShadows/Lofte/wiki/then
