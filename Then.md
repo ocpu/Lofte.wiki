@@ -2,7 +2,7 @@ The `then()` method returns a Promise. It takes up to two arguments: callback fu
 
 ### Syntax
 ```js
-p.then(onResolved[, onRejected]);
+p.then([onResolved][, onRejected]);
 
 p.then(function(value) {
    // fulfillment
