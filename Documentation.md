@@ -1,5 +1,3 @@
-# Instantiation
-
 ### Lofte
 ```js
 new Lofte( /*resolver*/ function (resolve, reject, onCancel, notify) { ... });
