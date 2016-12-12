@@ -2,7 +2,7 @@
 
 ### Lofte
 ```js
-new Lofte(/*resolver*/ function (resolve, reject, onCancel, notify) { ... });
+new Lofte( /*resolver*/ function (resolve, reject, onCancel, notify) { ... });
 ```
 #### resolver
 The function executed by the promise synchronously. It is it is called with `resolve`,
