@@ -12,3 +12,8 @@ on cancellation. `notify` broadcasts a value to the promise listeners. If an err
 thrown in the resolver function, the promise is rejected. The return value of the 
 resolver is ignored.
 
+### Methods
+#### [[Lofte.prototype.then|then]]
+#### [[Lofte.prototype.catch|catch]]
+
+[url-doc-then]: https://github.com/PoroShadows/Lofte/wiki/then
