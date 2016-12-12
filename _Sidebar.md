@@ -1,6 +1,6 @@
 [Home][url-home]
 
-[[**Documentation**|documentation]]
+[[Documentation|documentation]]
 - [[.then|then]]
 - [[.catch|catch]]
 - [[Lofte.resolve|resolve]]
