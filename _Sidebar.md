@@ -8,6 +8,6 @@
 - [[Lofte.all|all]]
 - [[Lofte.race|race]]
 
-[Example][example]
+[[Example|example]]
 
 [url-home]: https://github.com/PoroShadows/Lofte/wiki
