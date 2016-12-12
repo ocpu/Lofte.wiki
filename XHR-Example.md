@@ -1,5 +1,5 @@
 Most common example is with xhr (XmlHttpRequest) since it takes some
-time to get a response and data.
+time to get a response and data. And the most obvious asynchronous operation
 ```js
 getSomeResource('https://example.com').then(function(data) {
     console.log(data);
@@ -12,7 +12,7 @@ You can implement the previous function like this
 var Lofte = require('lofte');
 
 function getSomeResource(url) {
-    // The function in the arguments is usually called executor
+    // The function in the arguments is usually called executor or resolver
     return new Lofte(function (resolve, reject) {
         // Create the request
         var xhr = new XMLHttpRequest();
