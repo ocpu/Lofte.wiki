@@ -1,5 +1,5 @@
 This example was taken from <https://www.promisejs.org/> so I did not
-write this but still holds true to Lofte. `new Promise` is replaced with `new Lofte`
+write this myself but still a good example. `new Promise` is replaced with `new Lofte`
 since Lofte does not replace nor define the Promise variable.
 
 Consider the following synchronous JavaScript function to read a file and parse it
