@@ -1,7 +1,7 @@
 [Home][url-home]
 
 [**Documentation**][url-doc]
-- [Instantiation][url-doc-inst]
+- .then
 
 [Example][url-example]
 
